@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi Belencita ❤️</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffb6c1, #ff69b4, #ff1493);
+    color: #fff;
+    overflow-x: hidden;
+  }
+
+  .lock-screen, .main-content {
+    display: none;
+    height: 100vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .lock-screen {
+    display: flex;
+  }
+
+  input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  button {
+    margin-top: 15px;
+    background-color: #ff69b4;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background-color: #ff1493;
+    transform: scale(1.05);
+  }
+
+  .tabs {
+    display: flex;
+    justify-content: space-around;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    padding: 10px;
+  }
+
+  .tab {
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+  }
+
+  .tab:hover {
+    background-color: rgba(255,255,255,0.2);
+  }
+
+  .tab.active {
+    background-color: rgba(255,255,255,0.3);
+  }
+
+  .tab-content {
+    display: none;
+    padding: 30px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+  }
+
+  .tab-content.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+
+  iframe {
+    width: 90%;
+    max-width: 560px;
+    height: 315px;
+    border-radius: 15px;
+    margin: 15px 0;
+    box-shadow: 0px 0px 15px rgba(255,255,255,0.4);
+  }
+
+  .heart {
+    position: absolute;
+    color: rgba(255,255,255,0.4);
+    animation: floatUp 6s linear infinite;
+  }
+
+  @keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-800px); opacity: 0; }
+  }
+
+  /* Estilo para los recuerdos */
+  .notes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+  }
+
+  .note {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(6px);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 0 10px rgba(255,255,255,0.2);
+    transition: transform 0.3s, background 0.3s;
+  }
+
+  .note:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.3);
+  }
+
+  .note h3 {
+    margin-top: 0;
+    color: #fff;
+    text-align: center;
+  }
+
+  .note p {
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+
+<!-- Pantalla del código secreto -->
+<div class="lock-screen" id="lockScreen">
+  <h1>💖 Ingresa el código secreto 💖</h1>
+  <input type="password" id="codeInput" placeholder="Código...">
+  <button onclick="checkCode()">Entrar</button>
+  <p id="errorMsg" style="color:#ffdddd; margin-top:10px;"></p>
+</div>
+
+<!-- Contenido principal -->
+<div class="main-content" id="mainContent">
+  <div class="tabs">
+    <div class="tab active" onclick="openTab(0)">Carta para mi amor 💌</div>
+    <div class="tab" onclick="openTab(1)">Canciones que me hacen pensar en ti 🎵</div>
+    <div class="tab" onclick="openTab(2)">Recuerdos 💭</div>
+    <div class="tab" onclick="openTab(3)">Regalos 🎁</div>
+  </div>
+
+  <!-- TAB 1: Carta -->
+  <div class="tab-content active">
+    <h2>Carta para mi amor 💖</h2>
+    <p style="max-width:700px; margin:auto; line-height:1.6;">
+      Un día como hoy hace 27 años nació la niña más bella, hermosa, dulce y preciosa que haya podido conocer en esta vida,
+      una niña que merece todo por el esfuerzo y dedicación que pone a todas sus cosas, una niña soñadora y frágil que pese a todo
+      sigue luchando día a día por sus sueños.
+      <br><br>
+      Hoy es un día muy importante porque se celebra tu concepción, sin este día muchos de las personas que te conocemos no podríamos
+      disfrutar de tu hermosa compañía. Todos los que te conocemos estamos seguros de que eres una hermosa persona que vale la pena tener
+      a su lado, porque eres la mejor, mi Belencita, pero eres mía >:(
+      <br><br>
+      Quiero desearte el mejor cumpleaños, sé que pasarás un día hermoso junto a tus amigos y familiares, sé que serás muy feliz y te divertirás mucho.
+      Sobre tu parcial ni me preocupo porque sé que lo harás de maravilla, así que disfruta niña hermosa, te lo mereces.
+      <br><br>
+      Come mucho, ríe mucho, te mando un beso y abrazo enorme a la distancia.
+      <br><br>
+      💞 Te amo incondicionalmente mi bebé 💞
+      <br><br>
+      Te tengo preparados algunos presentes hechos por mí, espero que te gusten.
+    </p>
+  </div>
+
+  <!-- TAB 2: Canciones -->
+  <div class="tab-content">
+    <h2>Canciones que me hacen pensar en ti 🎶</h2>
+    <p>Estas canciones siempre me recuerdan a ti, mi amor 💓</p>
+
+    <iframe src="https://www.youtube.com/embed/1TAkfVw4DEE"
+      title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+
+    <iframe src="https://www.youtube.com/embed/kR3HgjQ7g1U"
+      title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+  </div>
+
+  <!-- TAB 3: Recuerdos -->
+  <div class="tab-content">
+    <h2>Recuerdos 💭</h2>
+    <p>Pequeños fragmentos de cómo comenzó nuestra historia 💕</p>
+
+    <div class="notes-container">
+      <div class="note">
+        <h3>18 de Agosto</h3>
+        <p>Te mandé solicitud para poder jugar, con mucho miedo de que no aceptaras, no tenía ninguna intención, simplemente buscaba alguien con quien jugar. Cuando vi que aceptaste, mi corazón se aceleró, no sabía que hacer, te escribí de jugar y me contestaste, mientras jugábamos estábamos escribiéndonos, bromeando, pude conocer un poquito de ti, desde ese momento sentí que serías importante para mi, estabas enfermita, como aun lo sigues estando xdd</p>
+      </div>
+
+      <div class="note">
+        <h3>20 de Agosto</h3>
+        <p>Pasaron un par de días que no te vi conectada, asumí que era porque estabas enfermita, la verdad me moría por hablarte y jugar contigo, luego vi que te conectaste y no sabía como iniciar conversación, estabas jugando y te fui preguntando muchas cosas, sobre cómo estás, qué música escuchas, hasta que me atreví a pedir tu número para hablar, y ahí comenzó lo que me gusta llamar, la mejor coincidencia de mi vida.
+        <br><br>
+        Cuando fuimos a whatsapp a conversar estaba super nervioso, la conversación iba bien, quedamos en vernos en un karaoke, jugar y hacer muchas cosas juntos, terminamos hablando por discord, la cual fue una de las noches más hermosas de mi vida, me contaste tanto, me di cuenta que somos tan parecidos, querías y buscabas lo mismo que yo, desde esa noche lo tenía claro, te quería a mi lado, fue muy rápido todo pero entendí que eres lo que mi alma siempre ha estado buscando, nos quedamos despiertos hasta las 3:23 para mi y 5:23 para ti, sabiendo que teníamos muchas cosas pendientes ese día jaja, la pasé super bien, fue el inicio del amor que tengo por ti.</p>
+      </div>
+
+      <div class="note">
+        <h3>21 de Agosto</h3>
+        <p>Era el día de tu presentación, estabas nerviosa, aun con moquillo y la nariz tapada, luego ibas a salir con tus amiguitas y yo al cine, todo el camino al cine lo único que pude pensar fue en tu hermosa voz, en lo bien que la pasamos, ya no quería estar separado de ti ni un minuto, te quería y quiero a mi lado siempre y por siempre.</p>
+      </div>
+
+      <div class="note">
+        <h3>22 de Agosto</h3>
+        <p>Para este día ya habíamos dicho y hecho muchas cosas, nos dejamos llevar por nuestros sentimientos, intentamos cosas rápido, pero sé que nada fue forzado, fue natural entre nosotros porque sentimos esa conexión, fue el día que decidí decirte que seas mi novia, bien loco yo jaja me valió verga todo, el tiempo etc. Solo quería que seas mía y solo mía, y tu aceptaste ser mi acompañante para toda la vida, yo ya había jurado ser siempre tuyo, pero ya teníamos una fecha importante.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 4: Regalos -->
+  <div class="tab-content">
+    <h2>Regalos 🎁</h2>
+    <p>Aquí puedes poner enlaces o pistas a tus regalos 😘</p>
+  </div>
+</div>
+
+<script>
+  const correctCode = "220825";
+
+  function checkCode() {
+    const input = document.getElementById("codeInput").value;
+    const errorMsg = document.getElementById("errorMsg");
+
+    if (input === correctCode) {
+      document.getElementById("lockScreen").style.display = "none";
+      document.getElementById("mainContent").style.display = "block";
+      createHearts();
+    } else {
+      errorMsg.textContent = "Código incorrecto 💔 intenta de nuevo.";
+    }
+  }
+
+  function openTab(index) {
+    document.querySelectorAll(".tab").forEach((t, i) => {
+      t.classList.toggle("active", i === index);
+      document.querySelectorAll(".tab-content")[i].classList.toggle("active", i === index);
+    });
+  }
+
+  // Efecto de corazones flotando
+  function createHearts() {
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "💖";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 24 + 12 + "px";
+      heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }, 400);
+  }
+</script>
+</body>
+</html>
